@@ -5,7 +5,7 @@
         "@hono/node-server": "^2.1.11",
         "date-fns": "^4.4.0",
         "drizzle-orm": "^0.45.4",
-        "hono": "^4.13.21",
+        "hono": "^4.13.26",
         "jose": "^6.2.18",
         "mime-types": "^3.0.2",
         "pg": "^8.23.1",
